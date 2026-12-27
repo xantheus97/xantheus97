@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="96" viewBox="0 0 1000 96" role="img" aria-label="XANTHEUS: create, experiment, evolve">
+<title>XANTHEUS · Create · Experiment · Evolve</title>
+<defs><linearGradient id="metal"><stop stop-color="#56606e"/><stop offset=".48" stop-color="#f0f6fc"/><stop offset="1" stop-color="#667383"/></linearGradient><linearGradient id="beam"><stop stop-color="#8b98aa" stop-opacity="0"/><stop offset=".5" stop-color="#f0f6fc"/><stop offset="1" stop-color="#8b98aa" stop-opacity="0"/></linearGradient><clipPath id="reveal"><rect width="1000" height="42" y="22"><animate attributeName="width" from="0" to="1000" dur="2.4s" begin="0s" fill="freeze"/></rect></clipPath></defs>
+<rect width="999" height="95" x=".5" y=".5" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M32 24h116m704 0h116M32 72h116m704 0h116" stroke="#424c59" stroke-width="1"/>
+<circle cx="32" cy="24" r="2" fill="#c9d1d9"/><circle cx="968" cy="24" r="2" fill="#c9d1d9"/>
+<text x="500" y="50" text-anchor="middle" fill="url(#metal)" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="23" letter-spacing="4" clip-path="url(#reveal)">CREATE  /  EXPERIMENT  /  EVOLVE</text>
+<path d="M238 70H762" stroke="#454f5c"/>
+<rect x="238" y="69" width="96" height="2" fill="url(#beam)"><animate attributeName="x" values="238;666;238" dur="6s" repeatCount="indefinite"/></rect>
+<text x="500" y="84" text-anchor="middle" fill="#8b949e" font-family="Consolas,monospace" font-size="9" letter-spacing="2">XANTHEUS  •  GITHUB EDITION</text>
+</svg>
