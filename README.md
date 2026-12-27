@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">XANTHEUS</h1>
-<p align="center"><strong>CREATE · EXPERIMENT · EVOLVE</strong></p>
+<p align="center"><img src="assets/identity-motion.svg" width="100%" alt="Create, experiment, evolve" /></p>
 
 ---
 
